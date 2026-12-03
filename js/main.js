@@ -108,24 +108,27 @@ document.addEventListener('DOMContentLoaded', function () {
 // =========================================
 // Pelacakan klik WhatsApp untuk Google Ads
 // -----------------------------------------
-// Isi WA_CONVERSION_LABEL dengan label konversi dari Google Ads
-// (Tujuan > Konversi > buat konversi "Klik WhatsApp" > lihat bagian
-//  "send_to": 'AW-17994951214/XXXXXXXXXXX' — salin bagian setelah garis miring).
+// Isi WA_CONVERSION_SEND_TO dengan kode "send_to" LENGKAP dari Google Ads
+// (Tujuan > Konversi > konversi "Klik WhatsApp" > Siapkan tag).
+// Contoh bentuknya:  'AW-123456789/AbCdEfGhIjk'
 // Selama masih kosong, klik tetap tercatat sebagai event "whatsapp_click"
 // tetapi BELUM dihitung sebagai konversi di Google Ads.
 // =========================================
-const WA_CONVERSION_LABEL = '';
+const WA_CONVERSION_SEND_TO = '';
 
 document.addEventListener('click', function (e) {
     const link = e.target.closest('a[href*="wa.me/"]');
     if (!link || typeof gtag !== 'function') return;
 
     const where = link.dataset.waSource || document.title;
-    gtag('event', 'whatsapp_click', { link_url: link.href, page_title: where });
+    gtag('event', 'whatsapp_click', {
+        link_url: link.href,
+        page_title: where
+    });
 
-    if (WA_CONVERSION_LABEL) {
+    if (WA_CONVERSION_SEND_TO) {
         gtag('event', 'conversion', {
-            send_to: 'AW-17994951214/' + WA_CONVERSION_LABEL
+            send_to: WA_CONVERSION_SEND_TO
         });
     }
 });
@@ -149,7 +152,10 @@ document.addEventListener('DOMContentLoaded', function () {
         ];
         if (f.message.value.trim()) lines.push('Question: ' + f.message.value.trim());
         const url = 'https://wa.me/' + form.dataset.wa + '?text=' + encodeURIComponent(lines.join('\n'));
-        if (typeof gtag === 'function') gtag('event', 'whatsapp_click', { link_url: url, page_title: 'Contact form' });
+        if (typeof gtag === 'function') {
+            gtag('event', 'whatsapp_click', { link_url: url, page_title: 'Contact form' });
+            if (WA_CONVERSION_SEND_TO) gtag('event', 'conversion', { send_to: WA_CONVERSION_SEND_TO });
+        }
         window.open(url, '_blank');
     });
 });
