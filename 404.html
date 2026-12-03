@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | AVENTRA Lombok Trekking</title>
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#1d4ed8">
+    <link rel="icon" type="image/png" href="/images/logo.png">
+
+    <!--
+        PENGALIH ALAMAT LAMA
+        Halaman ini tampil otomatis jika alamat tidak ditemukan.
+        Jika alamat lama ada di daftar di bawah, pengunjung langsung dipindah ke alamat baru.
+        Tambah baris baru dengan format:  "/alamat-lama.html": "/alamat-baru.html",
+    -->
+    <script>
+      var PINDAH = {
+        "/blog.html": "/blog/",
+        "/preparation-guide.html": "/blog/preparation-guide.html",
+        "/best-time-to-climb-rinjani.html": "/blog/best-time-to-climb-rinjani.html",
+        "/rinjani-packing-list.html": "/blog/rinjani-packing-list.html",
+        "/rinjani-zero-waste-trekking.html": "/blog/rinjani-zero-waste-trekking.html",
+        "/mount-rinjani-trekking-guide.html": "/blog/mount-rinjani-trekking-guide.html",
+        "/cancellation-policy.html": "/policy/cancellation-policy.html",
+        "/privacy-policy.html": "/policy/privacy-policy.html",
+        "/terms.html": "/policy/terms.html",
+        "/packages/2d1n-crater-rim-senaru.html": "/packages/2d1n-senaru-crater-rim.html",
+        "/about.html": "/about/",
+        "/contact.html": "/contact/",
+        "/price.html": "/price/",
+        "/map.html": "/map/"
+      };
+      var alamat = window.location.pathname.toLowerCase();
+      if (PINDAH[alamat]) {
+        window.location.replace(PINDAH[alamat] + window.location.search + window.location.hash);
+      }
+    </script>
+
+    <!-- Semua path pakai "/" di depan, karena halaman ini bisa tampil di folder mana saja -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased">
+
+    <!-- WhatsApp Melayang -->
+    <a href="https://wa.me/6281770570669" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <div class="w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors">
+            <i class="fa-brands fa-whatsapp text-white text-2xl"></i>
+        </div>
+    </a>
+
+    <!-- Header / Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-1.5 md:py-2.5 flex justify-between items-center gap-4">
+            <a href="/index.html" class="flex items-center gap-2 shrink-0">
+                <img src="/images/logo.png" alt="AVENTRA Logo" class="h-7 md:h-9 w-auto rounded-lg">
+                <div>
+                    <p class="text-base md:text-lg font-bold text-dark tracking-tight leading-none">AVENTRA</p>
+                    <p class="text-[7px] md:text-[8px] text-gray-500 font-medium uppercase tracking-wider mt-0.5">Lombok Trekking · Mount Rinjani</p>
+                </div>
+            </a>
+            <nav class="hidden lg:flex items-center gap-6 text-sm" aria-label="Main menu">
+                <a href="/index.html#home" class="nav-link">Home</a>
+                <a href="/about/" class="nav-link">About Us</a>
+                <a href="/index.html#packages" class="nav-link">Packages</a>
+                <a href="/price/" class="nav-link">Price</a>
+                <a href="/index.html#gallery" class="nav-link">Gallery</a>
+                <a href="./" class="nav-link">Contact</a>
+                <a href="/blog/" class="nav-link">Blog</a>
+            </nav>
+            <div class="flex items-center gap-2">
+                <a href="/nl/" hreflang="nl" lang="nl" class="lang-nl text-xs font-semibold text-gray-600 hover:text-primary border border-gray-200 rounded-full px-2.5 py-1" title="Nederlandse versie">NL</a>
+                <a href="/index.html#packages" class="bg-primary hover:bg-blue-800 text-white px-3 py-1 md:px-4 md:py-1.5 rounded-full font-semibold transition-all shadow-sm hover:shadow text-xs md:text-sm flex items-center gap-1.5">
+                    Book Now <i class="fa-solid fa-arrow-right text-[10px] md:text-xs"></i>
+                </a>
+                <button id="menuToggle" class="lg:hidden w-9 h-9 flex items-center justify-center rounded-lg text-gray-700 hover:bg-gray-100" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                    <i id="menuIcon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="mobileMenu" class="mobile-menu lg:hidden bg-white border-t border-gray-100" aria-label="Mobile menu">
+            <div class="container mx-auto px-4 py-2 flex flex-col text-sm font-medium text-gray-700">
+                <a href="/index.html#home" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">Home</a>
+                <a href="/about/" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">About Us</a>
+                <a href="/index.html#packages" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">Packages</a>
+                <a href="/price/" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">Price</a>
+                <a href="/index.html#gallery" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">Gallery</a>
+                <a href="./" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">Contact</a>
+                <a href="/blog/" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">Blog</a>
+                <a href="/nl/" hreflang="nl" lang="nl" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-gray-50">Nederlands</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-16 max-w-3xl text-center">
+
+        <p class="font-cursive text-secondary text-5xl md:text-6xl mb-2">
+            Oops — wrong trail!
+        </p>
+        <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
+            This page doesn't exist
+        </h1>
+        <p class="text-gray-600 mb-10">
+            The page may have moved, or the link has a typo.
+            Here is where you can go instead:
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-left mb-10">
+            <a href="/" class="block bg-white rounded-xl border border-gray-100 p-4 hover:border-primary">
+                <i class="fa-solid fa-house text-primary mb-2"></i>
+                <span class="block font-semibold text-gray-900">Home</span>
+            </a>
+            <a href="/index.html#packages" class="block bg-white rounded-xl border border-gray-100 p-4 hover:border-primary">
+                <i class="fa-solid fa-person-hiking text-primary mb-2"></i>
+                <span class="block font-semibold text-gray-900">Trekking packages</span>
+            </a>
+            <a href="/price/" class="block bg-white rounded-xl border border-gray-100 p-4 hover:border-primary">
+                <i class="fa-solid fa-tags text-primary mb-2"></i>
+                <span class="block font-semibold text-gray-900">Prices</span>
+            </a>
+            <a href="/map/" class="block bg-white rounded-xl border border-gray-100 p-4 hover:border-primary">
+                <i class="fa-solid fa-map-location-dot text-primary mb-2"></i>
+                <span class="block font-semibold text-gray-900">Rinjani map</span>
+            </a>
+            <a href="/blog/" class="block bg-white rounded-xl border border-gray-100 p-4 hover:border-primary">
+                <i class="fa-solid fa-pen-nib text-primary mb-2"></i>
+                <span class="block font-semibold text-gray-900">Blog &amp; tips</span>
+            </a>
+            <a href="/contact/" class="block bg-white rounded-xl border border-gray-100 p-4 hover:border-primary">
+                <i class="fa-solid fa-envelope text-primary mb-2"></i>
+                <span class="block font-semibold text-gray-900">Contact</span>
+            </a>
+        </div>
+
+        <a href="https://wa.me/6281770570669?text=Hi%20AVENTRA%2C%20I%20couldn%27t%20find%20a%20page%20on%20your%20website."
+           target="_blank"
+           class="inline-flex items-center bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-3 rounded-full">
+            <i class="fa-brands fa-whatsapp mr-2"></i>
+            Ask us on WhatsApp
+        </a>
+    </main>
+
+    <!-- Contact / Footer -->
+    <footer id="contact" class="bg-dark text-white pt-12 pb-8 mt-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+                <div>
+                    <a href="/index.html" class="flex items-center gap-2 mb-4">
+                        <img src="/images/logo.png" alt="AVENTRA Logo" class="h-9 w-auto rounded-lg">
+                        <p class="text-lg font-bold">AVENTRA</p>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed">Local Mount Rinjani trekking team based in Senaru, North Lombok, since 2018.</p>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <a href="https://www.tripadvisor.com/Attraction_Review-g297733-d34841899-Reviews-Aventra_Lombok_Trekking-Lombok_West_Nusa_Tenggara.html" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gray-800 hover:bg-[#34E0A1] hover:text-gray-900 text-gray-300 text-xs font-semibold px-3 py-2 rounded-full transition-colors"><i class="fa-brands fa-tripadvisor text-sm"></i> TripAdvisor</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=AVENTRA+Mount+Rinjani+Trekking,+Karang+Bajo,+Bayan,+Lombok+Utara" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gray-800 hover:bg-white hover:text-gray-900 text-gray-300 text-xs font-semibold px-3 py-2 rounded-full transition-colors"><i class="fa-solid fa-location-dot text-sm"></i> Google Maps</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Trekking Packages</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="/packages/2d1n-summit.html" class="hover:text-white transition-colors">2D1N Summit — From $120</a></li>
+                        <li><a href="/packages/3d2n-summit-lake.html" class="hover:text-white transition-colors">3D2N Summit & Lake — From $135</a></li>
+                        <li><a href="/packages/4d3n-complete.html" class="hover:text-white transition-colors">4D3N Complete — From $145</a></li>
+                        <li><a href="/packages/2d1n-senaru-crater-rim.html" class="hover:text-white transition-colors">2D1N Senaru Crater Rim — From $119</a></li>
+                        <li><a href="/packages/3d2n-senaru-sembalun.html" class="hover:text-white transition-colors">3D2N Senaru – Sembalun — From $134</a></li>
+                        <li><a href="/packages/3d2n-sembalun-torean.html" class="hover:text-white transition-colors">3D2N Sembalun – Torean — From $136</a></li>
+                        <li><a href="/packages/2d1n-setampol-green-summit.html" class="hover:text-white transition-colors">2D1N Setampol Green Summit — Price on request</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Useful Info</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="/blog/preparation-guide.html" class="hover:text-white transition-colors">Preparation Guide</a></li>
+                        <li><a href="/index.html#faq" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="/policy/cancellation-policy.html" class="hover:text-white transition-colors">Cancellation Policy</a></li>
+                        <li><a href="/policy/terms.html" class="hover:text-white transition-colors">Terms &amp; Conditions</a></li>
+                        <li><a href="/policy/privacy-policy.html" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><i class="fa-brands fa-whatsapp text-green-400 mr-2"></i><a href="https://wa.me/6281770570669" target="_blank" class="hover:text-white">+62 817-7057-0669 (WhatsApp, 24/7)</a></li>
+                        <li><i class="fa-solid fa-envelope text-primary mr-2"></i><a href="mailto:info.transportkita@gmail.com" class="hover:text-white">info.transportkita@gmail.com</a></li>
+                        <li><i class="fa-solid fa-location-dot text-primary mr-2"></i>Dusun Ancak Tengah, Karang Bajo, Bayan, North Lombok 83354, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
+                © 2026 AVENTRA Lombok Trekking. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
